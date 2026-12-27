@@ -1,6 +1,6 @@
 Pod::Spec.new do |s|
   s.name             = 'Ownmetry'
-  s.version          = '0.1.0'
+  s.version          = '0.1.1'
   s.summary          = 'Analítica autoalojada para apps iOS (ownmetry.com)'
   s.description      = 'SDK nativo para enviar eventos a una instalación de Ownmetry desde apps iOS. Sin dependencias externas.'
   s.homepage         = 'https://ownmetry.com'

@@ -16,6 +16,7 @@ final class Transport {
         var request = URLRequest(url: url)
         request.httpMethod = "POST"
         request.setValue("application/json", forHTTPHeaderField: "Content-Type")
+        request.setValue("*/*", forHTTPHeaderField: "Accept")
         request.setValue("Bearer \(config.token)", forHTTPHeaderField: "Authorization")
         request.httpBody = payload.data(using: .utf8)
         request.timeoutInterval = 5
