@@ -35,10 +35,10 @@ public final class Ownmetry {
         }
     }
 
-    /// Registra una pantalla (screen_view) y la deja como ruta actual.
+    /// Registra una pantalla como page_view (equivale a una página) y la deja como ruta actual.
     public func screen(_ path: String) {
         currentPath = normalizePath(path)
-        track("screen_view")
+        track("page_view")
     }
 
     /// Registra un evento personalizado en la pantalla actual.

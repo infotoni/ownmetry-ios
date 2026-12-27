@@ -13,12 +13,12 @@ En Xcode: **File → Add Packages** → pega:
 https://github.com/infotoni/ownmetry-ios
 ```
 
-Elige la regla de versión `0.1.1`.
+Elige la regla de versión `0.2.0`.
 
 ### CocoaPods
 
 ```ruby
-pod 'Ownmetry', '~> 0.1.1'
+pod 'Ownmetry', '~> 0.2.0'
 ```
 
 ## Uso
